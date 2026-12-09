@@ -1,773 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <!-- ♠ ACEOFENTERTAINMENT | Artist: Spade -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080910">
-  <meta name="description" content="Spade is a San Antonio open-format DJ. Explore music, live events, DJ event packages, remixes, and music production from AceOfEntertainment.">
-
-  <title>AceOfEntertainment | Spade</title>
-
-  <link rel="icon" type="image/png" href="assets/spade-logo.png">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ==============================
-       HEADER / NAVIGATION
-       ============================== -->
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="AceOfEntertainment home">
-      <img
-        src="assets/spade-logo.png"
-        alt=""
-        width="38"
-        height="38"
-      >
-      <span>AceOfEntertainment</span>
+ <head>
+  <!-- ♠ Built by Spade | AceOfEntertainment -->
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#080910" name="theme-color"/>
+  <meta content="Spade — San Antonio open-format DJ. Live performances, music, the story, and event bookings through AceOfEntertainment." name="description"/>
+  <title>
+   Enter the world | Spade · AceOfEntertainment
+  </title>
+  <link href="assets/spade-logo.webp" rel="icon"/>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span aria-hidden="true">
+     ♠
+    </span>
+    SPADE
+    <small>
+     ACEOFENTERTAINMENT
+    </small>
+   </a>
+   <button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button">
+    Menu
+    <span aria-hidden="true">
+     ＋
+    </span>
+   </button>
+   <nav aria-label="Main navigation" id="main-nav">
+    <a aria-current="page" href="index.html">
+     Home
     </a>
-
-    <button
-      class="menu-toggle"
-      type="button"
-      aria-label="Open menu"
-      aria-controls="main-nav"
-      aria-expanded="false"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-      <a href="#world">The World</a>
-      <a href="#experience">Experience</a>
-      <a href="#music">Music</a>
-      <a href="#spotlight">Live</a>
-      <a href="#packages">Packages</a>
-      <a href="#services">Services</a>
-      <a class="nav-contact" href="#contact">Contact</a>
-    </nav>
+    <a href="live.html">
+     Live
+    </a>
+    <a href="music.html">
+     Music
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="book.html">
+     Book Spade ↗
+    </a>
+   </nav>
   </header>
-
   <main id="main">
-
-    <!-- ==============================
-         HERO / SPADE LOGO / BACKGROUND
-         ============================== -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-banner">
-        <img
-          class="hero-banner-image"
-          src="assets/background-flyer.png"
-          alt=""
-          fetchpriority="high"
-        >
-
-        <div class="hero-grid" aria-hidden="true"></div>
-
-        <div class="hero-logo">
-          <img
-            src="assets/spade-logo.png"
-            alt="Spade logo in neon blue and pink"
-          >
-          <span class="hero-wordmark" aria-hidden="true">SPADE</span>
-        </div>
-      </div>
-
-      <div class="hero-content">
-        <p class="eyebrow">
-          ACEOFENTERTAINMENT
-          <span class="eyebrow-star">✦</span>
-          SAN ANTONIO, TEXAS
-        </p>
-
-        <h1 id="hero-title">
-          WELCOME TO<br>
-          <em>MY WORLD.</em>
-        </h1>
-
-        <p class="hero-description">
-          I'm Spade, a San Antonio DJ and Music Business student.
-          I play open format and shape each set around the event and
-          the crowd—from Latin music and hip-hop to EDM, R&amp;B, and more.
-          AceOfEntertainment is the home for my music, events, and
-          creative projects.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button button-primary" href="#music">
-            Explore My Music
-          </a>
-          <a class="button button-outline" href="#contact">
-            Book Spade
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-ticker" aria-hidden="true">
-        <span>
-          ACEOFENTERTAINMENT ✦ SPADE ✦ MUSIC ✦ LIVE SHOWS ✦ REMIXES ✦
-        </span>
-        <span>
-          ACEOFENTERTAINMENT ✦ SPADE ✦ MUSIC ✦ LIVE SHOWS ✦ REMIXES ✦
-        </span>
-      </div>
-    </section>
-
-    <!-- ==============================
-         THE WORLD
-         ============================== -->
-    <section class="world-section section" id="world">
-      <div class="section-heading">
-        <p class="eyebrow">01 / THE WORLD</p>
-        <h2>
-          ONE ARTIST.<br>
-          <em>A WORLD OF SOUND.</em>
-        </h2>
-      </div>
-
-      <div class="world-grid">
-        <article class="world-card world-card-music">
-          <span class="card-label">01 / SOUND</span>
-          <h3>THE MUSIC</h3>
-          <p>
-            Open-format sets that move between genres and match the room,
-            plus edits and original music as my sound develops.
-          </p>
-          <a href="#music">
-            Explore the Music <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <article class="world-card world-card-live">
-          <span class="card-label">02 / ENERGY</span>
-          <h3>THE SHOWS</h3>
-          <p>
-            From intimate parties to a full room moving together.
-            See the next performance and what's happening now.
-          </p>
-          <a href="#spotlight">
-            Upcoming Show <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <article class="world-card world-card-creative">
-          <span class="card-label">03 / CREATE</span>
-          <h3>THE CREATION</h3>
-          <p>
-            Custom mixes, dance edits, remixes, and music production.
-            Bring your idea and let’s find its sound.
-          </p>
-          <a href="#services">
-            Explore Services <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-      </div>
-    </section>
-
-    <!-- ==============================
-         EXPERIENCE / PHOTO GALLERY
-         ============================== -->
-    <section class="experience-section section" id="experience">
-      <div class="section-heading">
-        <p class="eyebrow">02 / LIVE EXPERIENCE</p>
-        <h2>
-          REAL MOMENTS.<br>
-          <em>REAL ENERGY.</em>
-        </h2>
-        <p class="section-intro">
-          A look at the rooms, parties, and live sets that are shaping
-          Spade. Every setup is built for the space and the people in it.
-        </p>
-      </div>
-
-      <div class="experience-grid">
-        <figure class="experience-card">
-          <img
-            src="assets/live-set.jpeg"
-            alt="Spade DJing under purple and pink stage lighting"
-            loading="lazy"
-          >
-          <figcaption>
-            <span>01 / LIVE SETS</span>
-            <strong>IN THE MIX</strong>
-          </figcaption>
-        </figure>
-
-        <figure class="experience-card">
-          <img
-            src="assets/private-party.jpeg"
-            alt="Spade DJing at a private party"
-            loading="lazy"
-          >
-          <figcaption>
-            <span>02 / PRIVATE EVENTS</span>
-            <strong>THE ROOM MOVES</strong>
-          </figcaption>
-        </figure>
-
-        <figure class="experience-card">
-          <img
-            src="assets/party-crowd.jpeg"
-            alt="Guests enjoying a party together"
-            loading="lazy"
-          >
-          <figcaption>
-            <span>03 / THE EXPERIENCE</span>
-            <strong>MORE THAN A SET</strong>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ==============================
-         MUSIC / ARTIST SIDE
-         ============================== -->
-    <section class="music-section section" id="music">
-      <div class="music-content">
-        <p class="eyebrow">03 / SPADE THE ARTIST</p>
-        <h2>
-          THE SOUND<br>
-          <em>IS BUILDING.</em>
-        </h2>
-
-        <p>
-          My love for music crosses genres. I can build a high-energy
-          EDM set, bring in Latin music, hip-hop, R&amp;B, or mix it all
-          together. The event and the people in front of me shape where
-          the set goes. I'm also working on remixes and original tracks
-          of my own.
-        </p>
-
-        <a
-          class="button button-outline"
-          href="https://www.youtube.com/@djofspades"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Watch on YouTube
-        </a>
-      </div>
-
-      <div class="music-mark" aria-hidden="true">
-        <img src="assets/spade-logo.png" alt="">
-      </div>
-    </section>
-
-    <!-- ==============================
-         TEMPORARY EVENT SPOTLIGHT
-         Replace after November 20, 2026
-         ============================== -->
-    <section class="spotlight-section section" id="spotlight">
-      <div class="spotlight-content">
-        <p class="eyebrow">04 / CURRENT SPOTLIGHT</p>
-
-        <div class="live-badge">
-          <span class="live-dot" aria-hidden="true"></span>
-          NEXT UP · NOVEMBER 20
-        </div>
-
-        <h2>
-          FREDSGIVING<br>
-          <em>RAVE.</em>
-        </h2>
-
-        <p class="spotlight-lead">
-          A night for the music to take over.
-        </p>
-
-        <p class="spotlight-description">
-          Hardstyle, techno, drum &amp; bass, house, and more.
-          Presented by Courtland Entertainment at San Antonio College,
-          with Spade performing.
-        </p>
-
-        <div class="event-details">
-          <span>FRIDAY, NOV 20, 2026</span>
-          <span>6:30–9:30 PM</span>
-          <span>FIESTA ROOM · SAN ANTONIO COLLEGE</span>
-        </div>
-
-        <a
-          class="button button-primary"
-          href="https://aceof1spade.github.io/fredsgiving-rave/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Event Details &amp; RSVP
-        </a>
-      </div>
-
-      <a
-        class="event-flyer"
-        href="https://aceof1spade.github.io/fredsgiving-rave/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="View Fredsgiving Rave details and RSVP"
-      >
-        <img
-          src="assets/fredsgiving-flyer.png"
-          alt="Fredsgiving Rave flyer for November 20 at San Antonio College"
-          loading="lazy"
-        >
-      </a>
-    </section>
-
-    <!-- ==============================
-         SERVICES / EVENT PACKAGES
-         ============================== -->
-    <section class="services-section section" id="services">
-      <div class="section-heading">
-        <p class="eyebrow">05 / ACEOFENTERTAINMENT SERVICES</p>
-
-        <h2>
-          YOUR EVENT.<br>
-          <em>YOUR ENERGY.</em>
-        </h2>
-
-        <p class="section-intro">
-          Choose a starting point, tell me your vision, and we’ll talk
-          through the details before I send a personalized quote.
-        </p>
-      </div>
-
-      <div class="packages" id="packages">
-        <div class="packages-heading">
-          <p class="eyebrow">DJ EVENT OPTIONS</p>
-          <h3>FIND YOUR KIND OF NIGHT.</h3>
-          <p>
-            These are starting points. Every booking is planned around
-            your space, schedule, crowd, and music preferences.
-          </p>
-        </div>
-
-        <div class="package-grid">
-
-          <!-- HOUSE PARTIES -->
-          <article class="package-card">
-            <span class="package-number">01 / PRIVATE</span>
-            <h4>House Party Sessions</h4>
-            <p>
-              Your people, your favorite tracks, a set built for the room.
-            </p>
-
-            <ul class="package-features">
-              <li>Open-format music shaped around your crowd</li>
-              <li>Sound suited to your space</li>
-              <li>Optional party lighting</li>
-            </ul>
-
-            <a href="#contact" data-package="House Party Sessions">
-              Plan My Event <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <!-- BIRTHDAYS -->
-          <article class="package-card">
-            <span class="package-number">02 / CELEBRATE</span>
-            <h4>Birthday Celebrations</h4>
-            <p>
-              A personalized soundtrack for your celebration and
-              the moments that matter.
-            </p>
-
-            <ul class="package-features">
-              <li>DJ performance, sound, and party lighting</li>
-              <li>Microphone for speeches and announcements</li>
-              <li>Planning for birthday songs and special moments</li>
-            </ul>
-
-            <a href="#contact" data-package="Birthday Celebrations">
-              Plan My Event <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <!-- QUINCES -->
-          <article class="package-card">
-            <span class="package-number">03 / MILESTONE</span>
-            <h4>Quince Celebrations</h4>
-            <p>
-              Music across generations, from meaningful traditions
-              to a full dance floor.
-            </p>
-
-            <ul class="package-features">
-              <li>English and Spanish announcements</li>
-              <li>Entrance and special-dance timeline planning</li>
-              <li>Sound and celebration lighting options</li>
-            </ul>
-
-            <a href="#contact" data-package="Quince Celebrations">
-              Plan My Event <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <!-- VENUE EVENTS -->
-          <article class="package-card">
-            <span class="package-number">04 / COMMUNITY</span>
-            <h4>Venue Events</h4>
-            <p>
-              A set that fits your audience, your venue,
-              and the atmosphere you want.
-            </p>
-
-            <ul class="package-features">
-              <li>Campus, community, and small venue events</li>
-              <li>Open-format or genre-focused music</li>
-              <li>Sound and lighting needs coordinated in advance</li>
-            </ul>
-
-            <a href="#contact" data-package="Venue Events">
-              Plan My Event <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <!-- ARTIST APPEARANCES -->
-          <article class="package-card">
-            <span class="package-number">05 / THE ARTIST</span>
-            <h4>Spade Live</h4>
-            <p>
-              Book Spade for a showcase, themed night,
-              or small festival appearance.
-            </p>
-
-            <ul class="package-features">
-              <li>Featured artist set with an agreed musical direction</li>
-              <li>Coordination with your organizer and sound team</li>
-              <li>Performance-only or custom production quote</li>
-            </ul>
-
-            <a href="#contact" data-package="Spade Live">
-              Plan My Event <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-        </div>
-
-        <p class="package-note">
-          Flexible performance hours available. Every quote confirms
-          the hours, services, venue requirements, and total price
-          before you book.
-        </p>
-
-        <div class="booking-steps" aria-label="How booking works">
-          <p>
-            <strong>01 / Tell me your vision</strong><br>
-            Start with a short inquiry.
-          </p>
-
-          <p>
-            <strong>02 / Make a plan</strong><br>
-            We discuss your music, space, and setup.
-          </p>
-
-          <p>
-            <strong>03 / Get your quote</strong><br>
-            Review your personalized event details.
-          </p>
-
-          <p>
-            <strong>04 / Reserve your date</strong><br>
-            Sign the agreement and pay the agreed retainer.
-          </p>
-        </div>
-      </div>
-
-      <!-- ==============================
-           MIXES / REMIXES / PRODUCTION
-           ============================== -->
-      <div class="service-list">
-        <article class="service-item">
-          <span class="service-number">01</span>
-
-          <div class="service-info">
-            <h3>CUSTOM MIXES &amp; DANCE EDITS</h3>
-            <p>
-              Personalized DJ mixes, entrances, and special-dance
-              edits built around your ideas and timing.
-            </p>
-          </div>
-
-          <a href="#contact" data-package="Custom Mix or Dance Edit">
-            Let's Talk <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <article class="service-item">
-          <span class="service-number">02</span>
-
-          <div class="service-info">
-            <h3>REMIXES &amp; PRODUCTION</h3>
-            <p>
-              Bring a musical idea or collaboration. We’ll agree on
-              the creative direction, scope, revisions, delivery,
-              and permitted use before starting.
-            </p>
-          </div>
-
-          <a href="#contact" data-package="Remix or Production">
-            Let's Talk <span aria-hidden="true">↗</span>
-          </a>
-        </article>
-      </div>
-    </section>
-
-    <!-- ==============================
-         ABOUT SPADE
-         ============================== -->
-    <section class="about-section section" id="about">
-      <p class="eyebrow">06 / BEHIND SPADE</p>
-
-      <div class="about-content">
-        <h2>
-          MEET<br>
-          <em>SPADE.</em>
-        </h2>
-
-        <p>
-          I'm Spade, a Hispanic Music Business student from
-          San Antonio, Texas. Music has always been bigger than
-          one genre for me. I love the energy of EDM, the connection
-          of Latin music, and the freedom to bring different sounds
-          together in one set.
-        </p>
-
-        <p>
-          AceOfEntertainment is the business I'm building alongside
-          the artist side—a home for DJ events, custom mixes,
-          remixes, and original music. I’m growing from the rooms
-          I play into the artist I want to become.
-        </p>
-      </div>
-    </section>
-
-    <!-- ==============================
-         CONTACT / BOOKING FORM
-         ============================== -->
-    <section class="contact-section section" id="contact">
-      <p class="eyebrow">07 / CONTACT ACEOFENTERTAINMENT</p>
-
-      <h2>
-        GOT A DATE?<br>
-        <em>GOT AN IDEA?</em>
-      </h2>
-
-      <p>
-        Tell me what you’re planning. We’ll talk through the details,
-        find the right fit, and put together a personalized quote.
+   <section class="portal" id="portal">
+    <div class="portal-stage">
+     <img alt="Spade performing in a mirrored mask at Fredsgiving" class="portal-photo" fetchpriority="high" src="assets/fredsgiving-feature.webp"/>
+     <div class="portal-shade">
+     </div>
+     <div class="corner top">
+      A
+      <br/>
+      ♠
+     </div>
+     <div class="portal-symbol">
+      <svg aria-hidden="true" fill="none" viewbox="0 0 144 160">
+       <defs>
+        <lineargradient id="spade-color">
+         <stop stop-color="#34c8ff">
+         </stop>
+         <stop offset="1" stop-color="#ff49cf">
+         </stop>
+        </lineargradient>
+       </defs>
+       <path d="M72 10 C60 32 22 45 15 67 C3 103 44 123 65 98 C64 117 58 128 48 138 L96 138 C86 128 80 117 79 98 C100 123 141 103 129 67 C122 45 84 32 72 10 Z" stroke="url(#spade-color)" stroke-width="1.6">
+       </path>
+      </svg>
+     </div>
+     <div class="hero-copy">
+      <p class="eyebrow">
+       SAN ANTONIO / OPEN FORMAT / ACEOFENTERTAINMENT
       </p>
-
-      <!-- FORMSPREE ENDPOINT -->
-      <form
-        class="inquiry-form"
-        id="inquiry-form"
-        action="https://formspree.io/f/xaenrzbg"
-        method="POST"
-        aria-label="Send a booking inquiry"
-      >
-        <div class="form-grid">
-
-          <!-- CLIENT NAME -->
-          <div class="form-field">
-            <label for="client-name">Your name</label>
-            <input
-              id="client-name"
-              name="clientName"
-              type="text"
-              autocomplete="name"
-              maxlength="100"
-              required
-            >
-          </div>
-
-          <!-- CLIENT EMAIL -->
-          <div class="form-field">
-            <label for="client-contact">Your email</label>
-            <input
-              id="client-contact"
-              name="email"
-              type="email"
-              autocomplete="email"
-              maxlength="150"
-              required
-            >
-          </div>
-
-          <!-- PACKAGE / PROJECT -->
-          <div class="form-field">
-            <label for="event-type">What are you planning?</label>
-            <select id="event-type" name="eventType" required>
-              <option value="">Choose an option</option>
-              <option>House Party Sessions</option>
-              <option>Birthday Celebrations</option>
-              <option>Quince Celebrations</option>
-              <option>Venue Events</option>
-              <option>Spade Live</option>
-              <option>Custom Mix or Dance Edit</option>
-              <option>Remix or Production</option>
-              <option>Something Else</option>
-            </select>
-          </div>
-
-          <!-- DATE -->
-          <div class="form-field">
-            <label for="event-date">
-              Event date <span class="optional">(if known)</span>
-            </label>
-            <input id="event-date" name="eventDate" type="date">
-          </div>
-
-          <!-- LOCATION -->
-          <div class="form-field">
-            <label for="event-location">
-              City or venue <span class="optional">(if known)</span>
-            </label>
-            <input
-              id="event-location"
-              name="eventLocation"
-              type="text"
-              maxlength="200"
-            >
-          </div>
-
-          <!-- CUSTOM HOURS -->
-          <div class="form-field">
-            <label for="event-hours">
-              Performance hours <span class="optional">(estimate)</span>
-            </label>
-            <input
-              id="event-hours"
-              name="eventHours"
-              type="number"
-              min="0.5"
-              max="24"
-              step="0.5"
-              placeholder="For example, 3.5"
-            >
-          </div>
-
-          <!-- MESSAGE -->
-          <div class="form-field form-field-full">
-            <label for="event-message">
-              Your vision <span class="optional">(optional)</span>
-            </label>
-            <textarea
-              id="event-message"
-              name="eventMessage"
-              rows="4"
-              maxlength="2000"
-              placeholder="Music styles, special moments, or the project you have in mind..."
-            ></textarea>
-          </div>
-        </div>
-
-        <button
-          class="button button-primary"
-          id="send-inquiry"
-          type="submit"
-        >
-          Send My Inquiry
-        </button>
-
-        <p class="form-note">
-          Your details are sent through Formspree so Spade can reply
-          by email. Sending an inquiry does not reserve a date.
-          Your booking is confirmed after the agreement and agreed retainer.
-        </p>
-
-        <p
-          id="inquiry-status"
-          class="form-status"
-          role="status"
-          aria-live="polite"
-        ></p>
-
-        <noscript>
-          <p>Submitting will open Formspree’s confirmation page.</p>
-        </noscript>
-      </form>
-
-      <!-- DIRECT CONTACT / SOCIALS -->
-      <div class="contact-actions">
-        <a
-          class="button button-outline"
-          href="mailto:aceof1.spade210@gmail.com"
-        >
-          Email Spade
-        </a>
-
-        <a
-          class="button button-primary"
-          href="https://www.instagram.com/ace_of.1spade/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Message Spade on Instagram
-        </a>
-
-        <a
-          class="button button-outline"
-          href="https://www.youtube.com/@djofspades"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Spade on YouTube
-        </a>
-
-        <a
-          class="button button-outline"
-          href="https://www.tiktok.com/@aceof1spade"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Spade on TikTok
-        </a>
+      <h1>
+       SPADE
+       <span class="period">
+        .
+       </span>
+      </h1>
+      <p class="hero-sub">San Antonio DJ &amp; Artist</p>
+      <div class="actions">
+       <a class="button" href="live.html#watch">
+        Watch Spade live ↗
+       </a>
+       <a class="button outline" href="book.html">
+        Request a quote ↗
+       </a>
       </div>
-    </section>
-  </main>
-
-  <!-- ==============================
-       FOOTER / ♠ ACEOFENTERTAINMENT
-       ============================== -->
-  <footer class="site-footer">
-    <a class="brand" href="#top" aria-label="Back to top">
-      <img
-        src="assets/spade-logo.png"
-        alt=""
-        width="34"
-        height="34"
-      >
-      <span>AceOfEntertainment</span>
-    </a>
-
-    <p>
-      © <span id="year">2026</span> AceOfEntertainment<br>
-      Spade · San Antonio, Texas
-    </p>
-
-    <div class="footer-socials">
-      <a
-        href="https://www.instagram.com/ace_of.1spade/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Instagram ↗
-      </a>
-
-      <a
-        href="https://www.tiktok.com/@aceof1spade"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        TikTok ↗
-      </a>
+     </div>
+     <div class="portal-bottom">
+      <span>
+       SCROLL TO EXPLORE ↓
+      </span>
+      <span>
+       LATIN · HIP-HOP · R&amp;B · EDM
+      </span>
+     </div>
+     <div class="corner bottom">
+      A
+      <br/>
+      ♠
+     </div>
     </div>
+   </section>
+   <section class="intro-band wrap">
+    <p class="eyebrow">
+     01 / Behind the decks
+    </p>
+    <div class="split">
+     <h2>ABOUT SPADE</h2>
+     <div>
+      <p class="lead">
+       Spade is a San Antonio-based open-format DJ and developing artist. His experience includes school dances, private celebrations, and live events.
+      </p>
+      <p>
+       Today, I build open-format sets around the people in front of me—from Latin and hip-hop to R&amp;B, EDM, and the unexpected track that brings everyone together.
+      </p>
+      <a class="text-link" href="about.html">
+       About Spade ↗
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="photo-story wrap">
+    <a class="image-link" href="live.html">
+     <img alt="Spade focused on the decks under blue lighting" class="" loading="lazy" src="assets/live-mixing.webp"/>
+     <span>
+      IN THE MIX / EXPLORE LIVE ↗
+     </span>
+    </a>
+    <div class="story-side">
+     <img alt="Spade at a live event" class="" loading="lazy" src="assets/spade-portrait.webp"/>
+     <p class="eyebrow">
+      Live Performances &amp; Private Events
+     </p>
+     <p>
+      Available for school dances, house parties, private celebrations, and featured DJ sets.
+     </p>
+    </div>
+   </section>
+   <section class="feature-night">
+    <div class="wrap split">
+     <div>
+      <p class="eyebrow">
+       02 / A night in the archive · November 20, 2026
+      </p>
+      <h2>
+       FREDSGIVING
+       <br/>
+       <em>
+        RAVE.
+       </em>
+      </h2>
+      <p>
+       Presented by Courtland Entertainment at San Antonio College. Spade headlined and contributed to event planning, promotion, and coordination.
+      </p>
+      <a class="text-link" href="live.html#fredsgiving">
+       View event highlights ↗
+      </a>
+     </div>
+     <img alt="Fredsgiving guests dancing beneath colored stage lights" class="" loading="lazy" src="assets/fredsgiving-crowd.webp"/>
+    </div>
+   </section>
+   <section class="wrap routes">
+    <p class="eyebrow">
+     03 / Explore
+    </p>
+    <a href="music.html">
+     <span>
+      01
+     </span>
+     <h2>
+      THE SOUND
+     </h2>
+     <span>
+      Mixes &amp; music ↗
+     </span>
+    </a>
+    <a href="live.html">
+     <span>
+      02
+     </span>
+     <h2>
+      THE MOMENTS
+     </h2>
+     <span>
+      Performances &amp; photos ↗
+     </span>
+    </a>
+    <a href="book.html">
+     <span>
+      03
+     </span>
+     <h2>
+      YOUR EVENT
+     </h2>
+     <span>
+      Packages &amp; inquiries ↗
+     </span>
+    </a>
+   </section>
+   <section class="closing wrap">
+    <p class="eyebrow">
+     AceOfEntertainment / Booking inquiries
+    </p>
+    <h2>BOOK SPADE</h2>
+    <a class="button" href="book.html">
+     Request a quote ↗
+    </a>
+   </section>
+  </main>
+  <footer class="wrap">
+   <div class="footer-top">
+    <a class="brand" href="index.html">
+     ♠ SPADE
+    </a>
+    <a href="mailto:aceof1.spade210@gmail.com">
+     aceof1.spade210@gmail.com ↗
+    </a>
+   </div>
+   <div class="socials">
+    <a href="https://www.instagram.com/ace_of.1spade/" rel="noopener noreferrer" target="_blank">
+     Instagram ↗
+    </a>
+    <a href="https://www.tiktok.com/@aceof1spade" rel="noopener noreferrer" target="_blank">
+     TikTok ↗
+    </a>
+    <a href="https://www.youtube.com/@djofspades" rel="noopener noreferrer" target="_blank">
+     YouTube ↗
+    </a>
+   </div>
+   <p class="credit">
+    Selected event photography:
+    <a href="https://www.instagram.com/aceplusstudios/" rel="noopener noreferrer" target="_blank">
+     AcePlusStudios
+    </a>
+    .
+   </p>
+   <p class="fine">
+    ©
+    <span id="year">
+     2026
+    </span>
+    AceOfEntertainment · Spade · San Antonio, Texas
+   </p>
   </footer>
-
-  <!-- WEBSITE SCRIPT -->
-  <script src="script.js"></script>
-</body>
+  <dialog aria-label="Photo viewer" id="photo-viewer">
+   <button aria-label="Close photo" id="close-photo" type="button">
+    Close ×
+   </button>
+   <img alt="" id="large-photo"/>
+   <p id="photo-caption">
+   </p>
+  </dialog>
+ </body>
 </html>
